@@ -28,12 +28,6 @@ build/
 .DS_Store
 Thumbs.db
 
-# Data and Reports (large/generated files)
-EDA_report/
-*.xlsx
-*.pdf
-*.png
-
 # Output folders
 EDA_Plots/
 EDA_report/
