@@ -65,13 +65,13 @@ pip install pandas openpyxl matplotlib scipy numpy
   | Buffalo    | [Value]            | [Value]           |
 
 ## 📈 Screenshots of Key Plots
-![Milk Collection Pie Chart](EDA_Plots/01_Milk_Collection_pie_chart.png)
-![Monthly Amount](EDA_Plots/02_monthly_2017_vs_2018_amount.png)
-![Monthly Trend](EDA_Plots/03_monthly_collection_trend.png)
-![Shift Collection](EDA_Plots/05_shift_collection.png)
-![Avg Fat by Animal](EDA_Plots/06_avg_fat_by_animal.png)
-![Top 10 Farmers Qty](EDA_Plots/07_top_10_farmers_qty.png)
-![Top 10 Farmers Amount](EDA_Plots/08_top_10_farmers_amount.png)
+Milk Collection Pie Chart
+Monthly Amount
+Monthly Trend
+Shift Collection
+Avg Fat by Animal
+Top 10 Farmers Qty
+Top 10 Farmers Amount
 
 ## 📝 Author
 **Khushi Thaker** - Data Scientist Assignment
