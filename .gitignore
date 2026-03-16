@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches and build outputs
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+coverage.xml
+*.cover
+*.log
+.cache
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+.venv
+
+# IDEs
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Data and Reports (large/generated files)
+EDA_report/
+*.xlsx
+*.pdf
+*.png
+
+# Output folders
+EDA_Plots/
+EDA_report/
